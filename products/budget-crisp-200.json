@@ -1,0 +1,20 @@
+{
+  "name": "BudgetCrisp 200",
+  "slug": "budget-crisp-200",
+  "brand": "BudgetCrisp",
+  "description": "An affordable compact two-slot toaster with seven browning levels — great value for small kitchens and light daily use.",
+  "price": 24.99,
+  "category": "toaster",
+  "rating": 3.9,
+  "reviewCount": 891,
+  "inStock": true,
+  "features": ["7 browning levels", "Cancel button", "Compact design"],
+  "specs": {
+    "watts": 750,
+    "slots": 2,
+    "dimensions": "9.8 x 5.5 x 6.2 in",
+    "weight": "2.8 lbs",
+    "cord": "28 in"
+  },
+  "images": ["https://picsum.photos/seed/budgetcrisp/800/400"]
+}

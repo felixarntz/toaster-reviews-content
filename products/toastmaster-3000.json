@@ -1,0 +1,25 @@
+{
+  "name": "ToastMaster 3000",
+  "slug": "toastmaster-3000",
+  "brand": "ToastMaster",
+  "description": "A reliable 1800W two-slot toaster with extra-wide slots, six browning levels, and cool-touch exterior — our top everyday pick.",
+  "price": 79.99,
+  "category": "toaster",
+  "rating": 4.8,
+  "reviewCount": 342,
+  "inStock": true,
+  "features": [
+    "Extra-wide slots",
+    "6 browning levels",
+    "Removable crumb tray",
+    "Cool-touch exterior"
+  ],
+  "specs": {
+    "watts": 1800,
+    "slots": 2,
+    "dimensions": "11.5 x 7.2 x 7.8 in",
+    "weight": "4.2 lbs",
+    "cord": "36 in"
+  },
+  "images": ["https://picsum.photos/seed/toastmaster/800/400"]
+}

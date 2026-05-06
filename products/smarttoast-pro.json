@@ -1,0 +1,27 @@
+{
+  "name": "SmartToast Pro WiFi",
+  "slug": "smarttoast-pro",
+  "brand": "SmartToast",
+  "description": "A WiFi-connected smart toaster with custom bread profiles, remote start, and Home Assistant integration for automation enthusiasts.",
+  "price": 149.99,
+  "category": "smart-toaster",
+  "rating": 4.2,
+  "reviewCount": 128,
+  "inStock": true,
+  "features": [
+    "WiFi connected",
+    "Custom bread profiles",
+    "Remote start",
+    "Home Assistant integration",
+    "LED display"
+  ],
+  "specs": {
+    "watts": 1500,
+    "slots": 2,
+    "dimensions": "12.0 x 7.5 x 8.2 in",
+    "weight": "5.1 lbs",
+    "cord": "40 in",
+    "connectivity": "WiFi 802.11 b/g/n"
+  },
+  "images": ["https://picsum.photos/seed/smarttoast/800/400"]
+}
